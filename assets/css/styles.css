@@ -200,3 +200,19 @@
 @media (max-width:700px){
   .hero-glow{width:85vw;right:0;top:32%;filter:blur(32px);opacity:.7}
 }
+
+/* Availability status. */
+.availability{margin-top:1.25rem}
+.availability-pill{display:inline-flex;align-items:center;gap:.55rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:.45rem .75rem;color:var(--text);font-size:.8rem;font-weight:600}
+.availability-dot{width:.5rem;height:.5rem;flex:none;border-radius:50%;background:var(--accent);animation:availability-pulse 2.5s ease-in-out infinite}
+.availability-divider{width:1px;height:1rem;background:var(--line)}
+.availability-roles{display:inline-flex;align-items:center;gap:.55rem;color:var(--text);opacity:.85}
+.availability-role-divider{width:1px;height:.8rem;background:var(--line);transform:rotate(18deg)}
+
+@keyframes availability-pulse{50%{opacity:.55;transform:scale(.8)}}
+@media(prefers-reduced-motion:reduce){.availability-dot{animation:none}}
+@media(max-width:420px){
+  .availability-pill{display:flex;flex-wrap:wrap;gap:.45rem .55rem;padding:0;border:0;border-radius:0;background:transparent}
+  .availability-divider{display:none}
+  .availability-roles{flex-basis:100%;margin-left:1.05rem;white-space:nowrap;font-weight:400}
+}

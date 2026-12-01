@@ -62,7 +62,7 @@ const navLinks = [...document.querySelectorAll('nav a')];
 const tracked = navLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
 const timeline = document.querySelector('.timeline');
 const hero = document.querySelector('.hero');
-const heroContact = document.querySelector('.hero .button');
+const heroContact = document.querySelector('.hero .button[href="#contact"]');
 let ticking = false;
 function onScroll() {
   if (ticking) return;
