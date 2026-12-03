@@ -2,6 +2,8 @@
 
 A personal portfolio built with HTML, CSS and vanilla JavaScript. No frameworks, build tools, analytics or third-party runtime requests.
 
+Site: https://jlocs.dev
+
 ## Run locally
 
 Open `index.html` in a browser, or serve the project directory with `python -m http.server 8000` and visit `http://localhost:8000`.

@@ -136,7 +136,7 @@
 .nav-wrap{min-height:60px}
 .js-nav.nav-visible .site-header,.js-nav .site-header:focus-within{transform:translateY(0);opacity:1;pointer-events:auto}
 .js-nav .hero-content{transform:translateY(calc(var(--hero-progress,0) * -2rem)) scale(calc(1 - var(--hero-progress,0) * .035));transform-origin:left center;opacity:calc(1 - var(--hero-progress,0) * .5)}
-.js-nav .hero-content:focus-within{opacity:1;transform:none}
+.js-nav .hero-content:has(:focus-visible){opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.js-nav .hero-content{transform:none;opacity:1}}
 .site-header::after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--accent);transform:scaleX(var(--reading-progress,0));transform-origin:left;pointer-events:none}
 @media(min-width:701px){.js-nav .hero{min-height:100svh}}

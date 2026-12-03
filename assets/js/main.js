@@ -9,10 +9,8 @@ const themeButtons = document.querySelectorAll('.theme-toggle');
 const darkPreference = window.matchMedia('(prefers-color-scheme: dark)');
 function currentTheme() { return root.dataset.theme || (darkPreference.matches ? 'dark' : 'light'); }
 function updateThemeButton() {
-  const next = currentTheme() === 'dark' ? 'light' : 'dark';
   themeButtons.forEach(button => {
-    button.setAttribute('aria-label', `Switch to ${next} theme`);
-    button.title = `Switch to ${next} theme`;
+    button.setAttribute('aria-pressed', String(currentTheme() === 'dark'));
   });
 }
 themeButtons.forEach(button => button.addEventListener('click', (event) => {
